@@ -1,0 +1,11 @@
+{
+  "name": "partner-in-trade",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "apt-get update && apt-get install -y openjdk-21-jdk && export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 && ./mvnw clean package -DskipTests",
+    "start": "java -jar target/*.jar"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
